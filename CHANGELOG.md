@@ -1,3 +1,13 @@
+## v1.14.0 (2026-12-26)
+
+### Feat
+
+- upgrade to python 3.15
+
+### Fix
+
+- **deps**: update dependency httpx to ^0.29.0
+
 ## v1.13.1 (2026-11-26)
 
 ### Fix
