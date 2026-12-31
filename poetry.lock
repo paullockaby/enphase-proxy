@@ -400,18 +400,18 @@ zstd = ["zstandard (>=0.18.0)"]
 
 [[package]]
 name = "hypercorn"
-version = "0.18.0"
+version = "0.19.2"
 description = "A ASGI Server based on Hyper libraries and inspired by Gunicorn"
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.13"
 groups = ["main"]
 files = [
-    {file = "hypercorn-0.18.0-py3-none-any.whl", hash = "sha256:225e268f2c1c2f28f6d8f6db8f40cb8c992963610c5725e13ccfcddccb24b1cd"},
-    {file = "hypercorn-0.18.0.tar.gz", hash = "sha256:d63267548939c46b0247dc8e5b45a9947590e35e64ee73a23c074aa3cf88e9da"},
+    {file = "hypercorn-0.19.2-py3-none-any.whl", hash = "sha256:eeacf42f5f1d205ba7017eb93ccffae64d31b20c009e088c3e2135b981e4f372"},
+    {file = "hypercorn-0.19.2.tar.gz", hash = "sha256:b21647f5d29fcf71fbdae3d569174754a23ab2732bdd38a9f5c4c1d1571eebef"},
 ]
 
 [package.dependencies]
-h11 = "*"
+h11 = ">=0.16.0"
 h2 = ">=4.3.0"
 priority = "*"
 uvloop = {version = "*", optional = true, markers = "extra == \"uvloop\""}
@@ -419,7 +419,7 @@ wsproto = ">=0.14.0"
 
 [package.extras]
 docs = ["pydata_sphinx_theme", "sphinxcontrib_mermaid"]
-h3 = ["aioquic (>=0.9.0)"]
+h3 = ["aioquic (>=1.9.0,<2)"]
 trio = ["trio"]
 uvloop = ["uvloop"]
 
@@ -1184,4 +1184,4 @@ h11 = ">=0.16.0,<1"
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.15.3 <3.16"
-content-hash = "12cf7038cc9a0287c8aef1db988115deb8d820fd9574c5603dae935030fbe4f9"
+content-hash = "01671c34c8ed36e281651c58c3d86c85bb1e143326dcf293486a499a5085ca53"
